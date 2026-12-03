@@ -1,7 +1,7 @@
 // Rhinestone Stippler — offline support.
 // Pages: network-first (you always get the newest version when online),
 // falling back to the cached copy offline. Other files: cache-first.
-const CACHE = 'rhinestone-stippler-v6';
+const CACHE = 'rhinestone-stippler-v7';
 const ASSETS = ['./', './index.html'];
 
 self.addEventListener('install', (e) => {
